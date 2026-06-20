@@ -1,8 +1,7 @@
 {
-  "name": "tree-sitter",
-  "version": "0.25.1",
+  "name": "@leo-studio/tree-sitter",
+  "version": "0.25.1-leo.0",
   "description": "Node.js bindings to the Tree-sitter parsing library",
-  "repository": "http://github.com/tree-sitter/node-tree-sitter",
   "publishConfig": {
     "access": "public"
   },
@@ -72,5 +71,9 @@
     "build": "prebuildify --napi --strip",
     "rebuild": "node-gyp rebuild",
     "test": "node -e \"require('child_process').spawnSync('node', ['--test', ...require('glob').sync('test/**/*.js')], {stdio:'inherit'})\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/leo-studio-ai/node-tree-sitter.git"
   }
 }
